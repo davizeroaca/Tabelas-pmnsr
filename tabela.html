@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tables</title>
+    <style>
+        h1 {
+            text-align: center;
+        }
+        table {
+            border-collapse: collapse;
+            margin: auto;
+            max-width: 500px;
+        }
+        tbody > tr:nth-child(2n) {
+            background-color: rgba(135, 206, 250, 0.425);
+        }
+        caption {
+            background-color: rgba(135, 206, 250, 0.425);
+            font-size: large;
+            padding-top: 3px;
+        }
+        td {
+            border: 1px solid black;
+            padding: 15px;
+        }
+        th {
+             border: 3px solid black;
+             font-size: 22px;
+             padding: 15px;
+             background-color: blue;
+             color: aliceblue;
+        }
+
+        .Nome {
+            font-style: italic;
+            font-size: 19px;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: left;
+        }
+        .Aura {
+            text-align: center;
+        }
+        #baixo {
+            font-size: small;
+        }
+        #baixao {
+            font-size: 9px;
+        }
+        #safadao {
+            color: rgb(156, 24, 24);
+            font-size: 20px;
+        }
+        #total {
+            font-size: 20px;
+            font-weight: 900;
+
+            text-align: center;
+            text-decoration: underline;
+
+            background-color: blue;
+            color: aliceblue;
+            border: 3px solid black;
+        }
+    </style>
+</head>
+<body>
+    <h1>Criando tabelas no HTML</h1>
+        <table>
+            <caption>Aura da equipe</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Nomes</th>
+                    <th scope="col">Aura</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td class="Nome">Norton</td>
+                    <td class="Aura">9999</td>
+                </tr>
+                <tr>
+                    <td class="Nome">Davi</td>
+                    <td class="Aura">99999999999999999999999999999999</td>
+                </tr>
+                <tr>
+                    <td class="Nome">Diniz</td>
+                    <td class="Aura">6767</td>
+                </tr>
+                <tr>
+                    <td class="Nome">Duda</td>
+                    <td class="Aura">-1000</td>
+                </tr>
+                <tr>
+                    <td class="Nome">Moacir</td>
+                    <td class="Aura" id="safadao">xxxx</td>
+                </tr>
+                <tr>
+                    <td class="Nome">Arley</td>
+                    <td class="Aura" id="baixao">67</td>
+                </tr>
+                <tr>
+                    <td class="Nome">Matheus</td>
+                    <td class="Aura" id="baixo">42</td>
+
+                </tr>
+                <tr>
+                    <td class="Nome">Tiago</td>
+                    <td class="Aura">100</td>
+                </tr>
+            </tbody>
+
+            <tfoot>
+                <tr>
+                    <th scope="row">Total</th>
+                    <td id="total">Máxima</td>
+                </tr>
+            </tfoot>
+        </table>
+</body>
+</html>
