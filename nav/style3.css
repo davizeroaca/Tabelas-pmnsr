@@ -1,0 +1,37 @@
+@charset "UTF-8";
+
+body {
+    margin: 0;
+}
+
+table {
+    margin: auto;
+    margin-top: 70px;
+    border-collapse: collapse;
+}
+
+th {
+    font-weight: bolder;
+}
+
+td, th {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+.cinza {
+    color: white;
+    background-color: gray;
+    font-weight: 900;
+}
+
+footer > p{
+    text-align: center;
+
+    margin: 0;
+    margin-top: 85vh;
+    padding: 7px;
+
+    background-color: black;
+    color: white;
+}

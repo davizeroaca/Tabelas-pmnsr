@@ -18,6 +18,10 @@ header > h1{
     font-size: 70px;
     margin-bottom: 0;
 }
+header a {
+    color: cyan;
+    text-decoration: none;
+}
 
 main {
     background-image: linear-gradient(to right, rgb(243, 194, 119), rgb(230, 184, 115));
@@ -34,10 +38,12 @@ table {
     margin: auto;
     border-collapse:collapse;
     font-weight: 500;
+    width: 700px;
 }
 td {
     border: 1px solid black;
     padding: 8px;
+    background-color: aliceblue;
 }
 
 footer > p{
