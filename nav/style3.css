@@ -4,6 +4,9 @@ body {
     margin: 0;
 }
 
+div.container {
+    overflow-x: scroll;
+}
 table {
     margin: auto;
     margin-top: 70px;
