@@ -33,6 +33,10 @@ iframe {
     border-radius: 100%;
 
 }
+#circulo_da_tela {
+    display: flex;
+    justify-content: center;
+}
 
 .cinza {
     color: white;
