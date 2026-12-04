@@ -4,13 +4,41 @@ body {
     margin: 0;
 }
 
+header {
+    background-color: rgb(109, 109, 255);
+    height: 200px;
+    margin-bottom: 80px;
+}
+header > a {
+    color: aliceblue;
+    text-decoration: none;
+    font-size: x-large;
+    position: relative;
+    left: 15%;
+}
+
 div.container {
     overflow-x: scroll;
 }
+.secao#um {
+    background-color: rgb(109, 109, 255);
+    width: 76%;
+    margin: auto;
+    margin-bottom: 100px;
+}
+.secao#dois {
+    background-color: rgb(109, 109, 255);
+    width: 76%;
+    margin: auto;
+}
+
 table {
     margin: auto;
     margin-top: 70px;
     border-collapse: collapse;
+    width: 70%;
+    position: relative;
+
 }
 
 th {
@@ -18,8 +46,9 @@ th {
 }
 
 td, th {
-    border: 1px solid black;
+    border: 1px solid rgb(0, 0, 0);
     padding: 5px;
+    background-color: aliceblue;
 }
 
 iframe {
